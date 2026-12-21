@@ -10,7 +10,7 @@
   --color-foreground: var(--foreground);
   --background-image-primary-gradient: var(--primary-gradient);
   --background-image-primary-gradient-hover: var(--primary-gradient-hover);
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
   /* Sidebar */
@@ -78,8 +78,8 @@
   --popover-foreground: oklch(0.145 0 0);
 
   /* Brand - Orange */
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
+--primary: #F97316;
+--primary-foreground: #FFFFFF;
 
   /* Secondary */
   --secondary: oklch(0.97 0 0);
@@ -155,8 +155,8 @@
   --popover-foreground: oklch(0.985 0 0);
 
   /* Brand - Orange */
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
+  --primary: #FB923C;
+--primary-foreground: #171717;
 
   /* Secondary */
   --secondary: oklch(0.269 0 0);
@@ -209,6 +209,8 @@
     #EA580C 100%
   );
 }
+
+
 
 /* ============================================
    BASE STYLES

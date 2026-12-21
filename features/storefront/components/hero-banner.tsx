@@ -1,3 +1,5 @@
+import { Button } from "@/components/ui/button";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import Link from "next/link";
 
 function HeroBanner() {
@@ -12,11 +14,11 @@ function HeroBanner() {
         </p>
 
         <div className="flex flex-col items-center justify-center gap-2">
-          <Link
-            href="/register"
-            className="bg-primary-gradient hover:bg-primary-gradient-hover text-white px-4 py-2 rounded-md font-semibold"
-          >
-            Start for free
+          <Link href="/register">
+            <Button className="h-12 flex items-center justify-center bg-primary-gradient hover:bg-primary-gradient-hover text-white p-4 rounded-md font-semibold">
+              <span className="text-lg font-semibold">Start for free</span>
+              <ChevronRight className="w-4 h-4 animate-pulse" />
+            </Button>
           </Link>
 
           <p className="text-xs text-muted-foreground">
