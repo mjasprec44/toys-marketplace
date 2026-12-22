@@ -17,6 +17,7 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
+import { AUTH_ROUTES, PUBLIC_ROUTES } from "@/lib/routes";
 
 const components: { title: string; href: string; description: string }[] = [
   {
@@ -127,8 +128,12 @@ export function MainNavigationMenu() {
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink
-            className={navigationMenuTriggerStyle()}
-            render={<Link href="/docs">Docs</Link>}
+            className={`${navigationMenuTriggerStyle()} hover:text-secondary hover:bg-secondary-foreground`}
+            render={<Link href={AUTH_ROUTES.LOGIN}>Login</Link>}
+          />
+          <NavigationMenuLink
+            className={`${navigationMenuTriggerStyle()} bg-primary text-secondary hover:bg-secondary-foreground`}
+            render={<Link href={AUTH_ROUTES.REGISTER}>Register</Link>}
           />
         </NavigationMenuItem>
       </NavigationMenuList>
