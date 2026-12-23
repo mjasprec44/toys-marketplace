@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "clean": "rm -rf .next && rm -rf node_modules && pnpm install"
+    "clean": "rm -rf .next && rm -rf node_modules && pnpm install",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
@@ -25,9 +27,11 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^10",
+    "eslint": "9.39.5",
     "eslint-config-next": "16.5.2",
-    "eslint-plugin-import-x": "^4.20.4",
+    "eslint-plugin-import": "2.32.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },

@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import {
   Empty,
   EmptyHeader,
@@ -5,7 +7,6 @@ import {
   EmptyDescription,
   EmptyContent,
 } from "@/components/ui/empty";
-import Link from "next/link";
 
 function NotFoundPage() {
   return (
@@ -20,7 +21,7 @@ function NotFoundPage() {
         </EmptyDescription>
       </EmptyHeader>
       <EmptyContent>
-        <Link href="/" className="text-sm text-muted-foreground">
+        <Link href="/" className="text-muted-foreground text-sm">
           Go to home
         </Link>
       </EmptyContent>

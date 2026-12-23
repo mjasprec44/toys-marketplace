@@ -1,35 +1,44 @@
 import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";
+import importPlugin from "eslint-plugin-import";
 
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   {
-    rules: {
-      // You may need to disable the specific import/* rules that are enabled.
-      // Alternatively, turn off the entire import plugin's rules if possible.
-      "import/no-anonymous-default-export": "off",
-      // ...add any other import/* rules that eslint-config-next enables
+    plugins: {
+      import: importPlugin,
     },
-  },
-  importX.flatConfigs.recommended,
-  importX.flatConfigs.typescript,
-  {
+    rules: {
+      "import/no-anonymous-default-export": "off",
+      "import/no-unresolved": "error",
+      "import/order": [
+        "warn",
+        {
+          groups: [
+            "builtin",
+            "external",
+            "internal",
+            ["parent", "sibling", "index"],
+            "object",
+            "type",
+          ],
+          "newlines-between": "always",
+          alphabetize: {
+            order: "asc",
+            caseInsensitive: true,
+          },
+        },
+      ],
+    },
     settings: {
       react: {
-        version: "19.3.1", // pin to your installed React version
+        version: "detect",
       },
     },
   },
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"]),
 ]);
 
 export default eslintConfig;

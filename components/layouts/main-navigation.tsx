@@ -1,12 +1,12 @@
 "use client";
 
-import * as React from "react";
-import Link from "next/link";
 import {
   CircleAlertIcon,
   CircleCheckIcon,
   CircleDashedIcon,
 } from "lucide-react";
+import Link from "next/link";
+import * as React from "react";
 
 import {
   NavigationMenu,
@@ -17,7 +17,7 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
-import { AUTH_ROUTES, PUBLIC_ROUTES } from "@/lib/routes";
+import { AUTH_ROUTES } from "@/lib/routes";
 
 const components: { title: string; href: string; description: string }[] = [
   {
@@ -154,7 +154,7 @@ function ListItem({
           <Link href={href}>
             <div className="flex flex-col gap-1 text-sm">
               <div className="leading-none font-medium">{title}</div>
-              <div className="line-clamp-2 text-muted-foreground">
+              <div className="text-muted-foreground line-clamp-2">
                 {children}
               </div>
             </div>
